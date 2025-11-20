@@ -1,0 +1,5 @@
+{
+  "name": "StudySync AI",
+  "description": "An intelligent study companion that analyzes your documents (PDF, Text, Images), provides curated web resources and videos via Google Search, and offers an interactive Q&A tutor.",
+  "requestFramePermissions": []
+}
